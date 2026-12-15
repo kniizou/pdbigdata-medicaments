@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.SQLTransformer","timestamp":1796910369833,"sparkVersion":"3.5.9","uid":"SQLTransformer_668354306a13","paramMap":{"statement":"\n                SELECT *, GREATEST(0.0, EXP(prediction_log) - 1.0) AS prediction\n                FROM __THIS__\n            "},"defaultParamMap":{}}

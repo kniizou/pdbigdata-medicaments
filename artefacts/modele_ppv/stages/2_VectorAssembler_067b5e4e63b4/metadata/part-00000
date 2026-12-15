@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1796910277005,"sparkVersion":"3.5.9","uid":"VectorAssembler_067b5e4e63b4","paramMap":{"inputCols":["dci_vecteur","dosage_vecteur","unite_dosage_vecteur","forme_vecteur","presentation_vecteur"],"outputCol":"features"},"defaultParamMap":{"handleInvalid":"error","outputCol":"VectorAssembler_067b5e4e63b4__output"}}
