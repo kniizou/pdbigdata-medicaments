@@ -1,0 +1,32 @@
+{
+  "effectifs": {
+    "train": 4504,
+    "test": 1205
+  },
+  "meilleur_modele_selon_mae_cv": "regression_lineaire",
+  "modeles": {
+    "reference_mediane": {
+      "test": {
+        "mae": 245.07724481327836,
+        "rmse": 1202.7632284086294,
+        "r2": -0.032447174831382375
+      }
+    },
+    "regression_lineaire": {
+      "mae_validation_croisee": 234.54220708633338,
+      "test": {
+        "mae": 185.7803372777327,
+        "rmse": 892.6395351121437,
+        "r2": 0.43133068881806114
+      }
+    },
+    "foret_aleatoire": {
+      "mae_validation_croisee": 287.9964785504197,
+      "test": {
+        "mae": 236.21580507554938,
+        "rmse": 1178.524789634374,
+        "r2": 0.00874589192628017
+      }
+    }
+  }
+}
